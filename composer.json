@@ -1,0 +1,20 @@
+{
+    "name": "framecreative/craft-per-site-field-options",
+    "description": "Per-site option lists for Craft's Dropdown, Radio Buttons, Checkboxes, Multi-select and Button Group fields.",
+    "type": "craft-plugin",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "craftcms/cms": "^5.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "framecreative\\persitefieldoptions\\": "src/"
+        }
+    },
+    "extra": {
+        "name": "Per-Site Field Options",
+        "handle": "per-site-field-options",
+        "class": "framecreative\\persitefieldoptions\\PerSiteFieldOptions"
+    }
+}
